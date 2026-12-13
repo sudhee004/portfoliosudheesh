@@ -1,0 +1,226 @@
+.scene {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  width: 100%;
+  aspect-ratio: 1.4;
+  overflow: hidden;
+  container-type: inline-size;
+  text-align: left;
+  text-transform: none;
+  pointer-events: none;
+}
+
+.scene > img {
+  position: absolute;
+  z-index: -1;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scene-jarvis {
+  justify-items: center;
+  background: radial-gradient(circle at 50% 46%, #0377ef 0, #073683 28%, #061530 51%, #010715 80%);
+}
+
+.scene-jarvis::before,
+.scene-jarvis::after,
+.scene-jarvis .voice-orb {
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  width: 100%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+.scene-jarvis::before {
+  content: "";
+  background: repeating-radial-gradient(circle, #73caff55 0 0.14cqw, transparent 0.28cqw 2.8cqw);
+  mask-image: radial-gradient(closest-side, black 34%, transparent 90%);
+}
+
+.scene-jarvis::after {
+  content: "";
+  background: repeating-conic-gradient(#89deff99 0deg 0.35deg, transparent 0.5deg 1.8deg);
+  mask-image: radial-gradient(closest-side, transparent 41%, black 42%, black 46%, transparent 47%, transparent 54%, #0006 54% 55%, transparent 55.5%);
+}
+
+.scene-jarvis .voice-orb {
+  display: grid;
+  place-items: center;
+  width: 35%;
+  background:
+    radial-gradient(circle at 35% 0, #d5ffff, transparent 15%),
+    radial-gradient(circle at 75% 100%, #22faff, transparent 25%),
+    radial-gradient(circle at 45% 45%, #051840 20%, #0051c5 58%, #5ec5ff 66%, #edffff 70%);
+  box-shadow: inset 0 0 1cqw #cefbff, 0 0 0.5cqw #b8ffff, 0 0 3cqw #0fc6ff, 0 0 10cqw #146eff;
+}
+
+.scene-jarvis .voice-wave {
+  display: flex;
+  align-items: center;
+  gap: 0.94cqw;
+  filter: drop-shadow(0 0 1.2cqw #34d8ff);
+}
+
+.scene-jarvis .voice-wave i {
+  width: 1cqw;
+  height: 2cqw;
+  border-radius: 1cqw;
+  background: #deffff;
+}
+
+.scene-jarvis .voice-wave i:nth-child(2),
+.scene-jarvis .voice-wave i:nth-child(10) { height: 5cqw; }
+.scene-jarvis .voice-wave i:nth-child(3) { height: 8cqw; }
+.scene-jarvis .voice-wave i:nth-child(4) { height: 5.5cqw; }
+.scene-jarvis .voice-wave i:nth-child(5) { height: 13cqw; }
+.scene-jarvis .voice-wave i:nth-child(6) { height: 9cqw; }
+.scene-jarvis .voice-wave i:nth-child(7) { height: 6.4cqw; }
+.scene-jarvis .voice-wave i:nth-child(8) { height: 10.7cqw; }
+.scene-jarvis .voice-wave i:nth-child(9) { height: 7.3cqw; }
+
+.scene-jarvis .voice-status {
+  position: absolute;
+  bottom: 9%;
+  color: #dffaff;
+  font: 500 3.1cqw/1 'Geist', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* Ali Choubin — https://unsplash.com/photos/pm-LSky8ZAM */
+.scene-fashion {
+  background: #dfdcd5;
+}
+
+.scene-fashion > img {
+  top: 0;
+  right: 0;
+  width: 65%;
+  object-position: 50% top;
+  mix-blend-mode: multiply;
+  filter: grayscale(1) contrast(1.09);
+  mask-image: linear-gradient(to right, transparent, black 15%, black 98%, transparent);
+}
+
+.scene-fashion .fashion-mark {
+  margin-left: 6%;
+  color: #121110;
+  font: 400 14.5cqw/0.99 'Anton', Impact, sans-serif;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+/* Pushpak Dsilva — https://unsplash.com/photos/2UeBOL7UD34 */
+.scene-treats {
+  background: linear-gradient(125deg, #fff0df, #ffcfb8 55%, #ffb79a);
+}
+
+.scene-treats > img {
+  width: 83%;
+  top: 0;
+  right: -14%;
+  object-position: 50% 56%;
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(to right, transparent 2%, #0003 16%, black 32%);
+}
+
+.scene-treats .treats-mark {
+  margin-left: 6%;
+  color: #59210f;
+  font: italic 700 16cqw/0.83 Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.085em;
+  transform: rotate(-9deg);
+  transform-origin: 20% center;
+  text-shadow: 0 0.5cqw #ffe5c5;
+}
+
+/* A café mug carrying the Python interpreter prompt. */
+.scene-python {
+  justify-items: center;
+  background-color: #acdfc4;
+  background-image:
+    linear-gradient(#25664a1f 1px, transparent 1px),
+    linear-gradient(90deg, #25664a1f 1px, transparent 1px);
+  background-size: 6.25% 8.75%;
+  background-position: center;
+  color: #112f28;
+}
+
+.scene-python::before,
+.scene-python::after {
+  content: "";
+  position: absolute;
+  background: #fff6cc;
+  width: 9cqw;
+  height: 12cqw;
+  clip-path: polygon(50% 0, 62% 36%, 100% 50%, 62% 64%, 50% 100%, 38% 64%, 0 50%, 38% 36%);
+}
+
+.scene-python::before {
+  left: 14%;
+  top: 14%;
+}
+
+.scene-python::after {
+  right: 14%;
+  bottom: 14%;
+  transform: scale(0.72);
+}
+
+.scene-python .coffee-cup {
+  position: relative;
+  width: 40cqw;
+  height: 41cqw;
+  transform: translateX(-3cqw) rotate(-12deg);
+  filter: drop-shadow(0.9cqw 1.1cqw currentColor);
+}
+
+.scene-python .coffee-handle {
+  position: absolute;
+  right: -28%;
+  top: 27%;
+  width: 47%;
+  height: 48%;
+  border: 3.7cqw solid #ffcd51;
+  box-shadow: inset 0 0 0 0.88cqw currentColor, 0 0 0 0.88cqw currentColor;
+  border-radius: 50%;
+}
+
+.scene-python .coffee-body {
+  position: absolute;
+  inset: 17% 0 0;
+  display: grid;
+  place-items: center;
+  padding: 4cqw 2cqw 0 0;
+  border: 0.95cqw solid;
+  border-radius: 0 0 48% 48% / 0 0 30% 30%;
+  background: #ffcf54;
+  box-shadow: inset -4cqw -1.6cqw #f4a239, inset 2cqw 0 #ffea9f;
+  font: 800 10.6cqw/1 'Geist', sans-serif;
+  letter-spacing: -0.06em;
+}
+
+.scene-python .coffee-surface {
+  position: absolute;
+  inset: 0 0 66%;
+  display: block;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #ffe88b;
+  border: 0.95cqw solid;
+  box-shadow: inset 0 0 0 1.5cqw #fff0b8;
+}
+
+.scene-python .coffee-surface::after {
+  content: "";
+  position: absolute;
+  inset: 14% 5% 10%;
+  border-radius: 50%;
+  border: 0.75cqw solid #6d381d;
+  background: radial-gradient(ellipse at 50% 125%, #673519 55%, #c27238 56%);
+}

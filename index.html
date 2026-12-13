@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0d">
+  <meta name="description" content="Sudheesh S, full-stack developer in India. Explore my Python voice assistant, interactive Python course, Java storefront and real-time ordering app.">
+  <title>Sudheesh S — Full-Stack Developer & AI Builder</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/sudheesh.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="scenes.css">
+  <script defer src="app.js"></script>
+  <script defer src="liquid.js"></script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+  <div class="landing" id="home">
+    <header class="wrap header">
+      <a class="brand" href="#home" aria-label="Sudheesh home"><img src="assets/mark.svg" width="34" height="34" alt="">Sudheesh<span>.</span></a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#contact" class="talk">Let’s talk <svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Open navigation"><svg aria-hidden="true" class="icon menu" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" class="icon x" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+    </header>
+    <main class="wrap intro">
+      <div class="poster" aria-hidden="true"><span>PORTFOLIO</span></div>
+      <div class="art">
+        <canvas id="liquid" aria-hidden="true"></canvas>
+        <img class="portrait" src="assets/sudheesh.webp" alt="Sudheesh S" fetchpriority="high" width="1254" height="1254" draggable="false">
+      </div>
+      <div class="intro-copy">
+        <p class="availability"><span></span>Available for work</p>
+        <h1><span class="salute">Hi, I’m </span><strong>Sudheesh S<span>.</span></strong><span class="light-only">I’m a</span></h1>
+        <div class="book-wrap">
+          <button class="book" type="button" aria-label="Full-Stack Developer. Show next role" title="Flip to the next role">
+            <span class="sheet"><span id="role">Full-Stack Developer</span><span class="corner"></span></span>
+            <span class="loops" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </button>
+        </div>
+        <div class="ctas">
+          <a class="primary" href="#work">View my work <span><svg aria-hidden="true" class="icon arrow-down-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></svg></span></a>
+          <a class="resume" href="assets/Sudheesh-S-Resume.pdf" download="Sudheesh-S-Resume.pdf">Resume <svg aria-hidden="true" class="icon download" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg></a>
+        </div>
+      </div>
+      <button id="theme" class="pendant" aria-label="Switch to light theme" title="Switch to light theme">
+        <span class="cord"></span><span class="switch"><svg aria-hidden="true" class="icon sun" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><svg aria-hidden="true" class="icon moon" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></span>
+      </button>
+    </main>
+    <div class="hero-foot wrap">
+      <div class="social">
+        <a href="https://github.com/sudhee004" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" class="icon github" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M9 22v-3.5c-4.5 1.4-4.5-2-6-2.5M15 22v-3.87c0-1.07-.32-1.85-1-2.26 3.29-.37 6.75-1.6 6.75-7.28A5.75 5.75 0 0 0 19.2 4.6c.15-.53.65-1.97-.15-3.6 0 0-1.28-.4-4.13 1.5a14.8 14.8 0 0 0-6 0C6.08.6 4.8 1 4.8 1 4 2.63 4.5 4.07 4.65 4.6A5.75 5.75 0 0 0 3.1 8.6c0 5.65 3.44 6.9 6.73 7.28A3.19 3.19 0 0 0 9 18.5"/></svg></a>
+        <a href="https://www.linkedin.com/in/sudheesh-sura-09a28627a/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true" class="icon linkedin" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="3" y="8.5" width="3.5" height="12.5"/><circle cx="4.75" cy="4" r="1.9"/><path d="M10.5 21V8.5H14v1.8c2.3-3.5 7-2.3 7 2.7v8h-3.5v-7a1.75 1.75 0 0 0-3.5 0v7Z"/></svg></a>
+        <a href="mailto:sudhee2004s@gmail.com" aria-label="Email Sudheesh"><svg aria-hidden="true" class="icon mail" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></a>
+      </div>
+      <a class="scroll mono" href="#work"><svg aria-hidden="true" class="icon arrow-down" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>Scroll to explore</a>
+      <button class="motion mono" id="motion" aria-pressed="true"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span><span id="motion-label">Motion on</span></button>
+    </div>
+  </div>
+
+  <section class="wrap section" id="work" aria-labelledby="work-title">
+    <div class="section-head">
+      <h2 id="work-title">Selected work<span>.</span></h2>
+      <span class="mono">2026</span>
+    </div>
+    <div class="projects">
+      <article class="project" data-id="python">
+        <div class="scene scene-python" aria-hidden="true">
+          <span class="coffee-cup">
+            <span class="coffee-handle"></span>
+            <span class="coffee-body">&gt;&gt;&gt;</span>
+            <span class="coffee-surface"></span>
+          </span>
+        </div>
+        <div class="project-title"><h3>Learn Python</h3><button aria-label="Explore Learn Python" aria-haspopup="dialog"><svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+        <p>Learn Python by running a virtual café, one line of code at a time.</p>
+        <div class="tags"><span>Python</span><span>Pyodide</span><span>JavaScript</span></div>
+        <template>
+          <p>I built 26 lessons around a neighbourhood café. Each exercise connects a Python concept to something you can see, like the total on a receipt or a new order on the pickup board.</p>
+          <p>Pyodide runs Python in the browser. A web worker handles code execution so the interface stays responsive as learners experiment.</p>
+          <div class="links"><a href="https://learnpywithme.vercel.app/" target="_blank" rel="noopener">Open live course <svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="https://github.com/sudhee004/learnpywithme" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" class="icon github" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M9 22v-3.5c-4.5 1.4-4.5-2-6-2.5M15 22v-3.87c0-1.07-.32-1.85-1-2.26 3.29-.37 6.75-1.6 6.75-7.28A5.75 5.75 0 0 0 19.2 4.6c.15-.53.65-1.97-.15-3.6 0 0-1.28-.4-4.13 1.5a14.8 14.8 0 0 0-6 0C6.08.6 4.8 1 4.8 1 4 2.63 4.5 4.07 4.65 4.6A5.75 5.75 0 0 0 3.1 8.6c0 5.65 3.44 6.9 6.73 7.28A3.19 3.19 0 0 0 9 18.5"/></svg></a></div>
+        </template>
+      </article>
+      <article class="project" data-id="fashion">
+        <div class="scene scene-fashion" aria-hidden="true">
+          <img src="assets/scene-fashion.webp" alt="" loading="lazy" width="800" height="1000">
+          <span class="fashion-mark">Fashion<br>Shop</span>
+        </div>
+        <div class="project-title"><h3>FashionShop</h3><button aria-label="Explore FashionShop" aria-haspopup="dialog"><svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+        <p>A Java storefront that takes shoppers from browsing to checkout.</p>
+        <div class="tags"><span>Java</span><span>JSP &amp; Servlets</span><span>MySQL</span></div>
+        <template>
+          <p>I built the account, category filters, cart, checkout and order history for a fashion store. Sessions keep a shopper’s cart connected to their account across pages.</p>
+          <p>The application runs on Apache Tomcat. Servlets handle requests, JSP renders the pages, and reusable data access objects handle MySQL queries through JDBC.</p>
+          <div class="links"><a href="https://github.com/sudhee004/fashion_store" target="_blank" rel="noopener">View source <svg aria-hidden="true" class="icon github" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M9 22v-3.5c-4.5 1.4-4.5-2-6-2.5M15 22v-3.87c0-1.07-.32-1.85-1-2.26 3.29-.37 6.75-1.6 6.75-7.28A5.75 5.75 0 0 0 19.2 4.6c.15-.53.65-1.97-.15-3.6 0 0-1.28-.4-4.13 1.5a14.8 14.8 0 0 0-6 0C6.08.6 4.8 1 4.8 1 4 2.63 4.5 4.07 4.65 4.6A5.75 5.75 0 0 0 3.1 8.6c0 5.65 3.44 6.9 6.73 7.28A3.19 3.19 0 0 0 9 18.5"/></svg></a></div>
+        </template>
+      </article>
+      <article class="project" data-id="jarvis">
+        <div class="scene scene-jarvis" aria-hidden="true">
+          <span class="voice-orb">
+            <span class="voice-wave">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </span>
+          </span>
+          <span class="voice-status">Listening…</span>
+        </div>
+        <div class="project-title"><h3>Jarvis</h3><button aria-label="Explore Jarvis" aria-haspopup="dialog"><svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+        <p>A voice assistant for opening apps and finding files on Windows.</p>
+        <div class="tags"><span>Python</span><span>Gemini API</span><span>Speech recognition</span></div>
+        <template>
+          <p>I connected wake-word detection, speech recognition and text-to-speech to build a desktop assistant. It can open a local app, access a file or use Gemini to answer a question.</p>
+          <p>Conversation memory lets Jarvis respond to follow-up questions. I tested speech input, API responses and local commands separately to pinpoint where a request failed.</p>
+          <div class="links"><a href="https://github.com/sudhee004/Jarvis_ai" target="_blank" rel="noopener">Explore the web version <svg aria-hidden="true" class="icon github" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M9 22v-3.5c-4.5 1.4-4.5-2-6-2.5M15 22v-3.87c0-1.07-.32-1.85-1-2.26 3.29-.37 6.75-1.6 6.75-7.28A5.75 5.75 0 0 0 19.2 4.6c.15-.53.65-1.97-.15-3.6 0 0-1.28-.4-4.13 1.5a14.8 14.8 0 0 0-6 0C6.08.6 4.8 1 4.8 1 4 2.63 4.5 4.07 4.65 4.6A5.75 5.75 0 0 0 3.1 8.6c0 5.65 3.44 6.9 6.73 7.28A3.19 3.19 0 0 0 9 18.5"/></svg></a></div>
+        </template>
+      </article>
+      <article class="project" data-id="treats">
+        <div class="scene scene-treats" aria-hidden="true">
+          <img src="assets/scene-treats.webp" alt="" loading="lazy" width="900" height="1350">
+          <span class="treats-mark">Choco<br>Treats</span>
+        </div>
+        <div class="project-title"><h3>Choco Treats</h3><button aria-label="Explore Choco Treats" aria-haspopup="dialog"><svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></button></div>
+        <p>A dessert menu with a shopping cart and live order updates.</p>
+        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Firebase</span></div>
+        <template>
+          <p>I built a responsive ordering flow for browsing a dessert menu, managing a cart and placing orders. Reusable React components keep the controls consistent across screens.</p>
+          <p>Firebase handles order data and pushes updates to the interface. I tested the flow from the first menu selection through order management.</p>
+          <div class="links"><a href="mailto:sudhee2004s@gmail.com?subject=Choco%20Treats%20walkthrough">Request a walkthrough <svg aria-hidden="true" class="icon mail" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></a></div>
+        </template>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="about" aria-labelledby="about-title">
+    <div class="about-row">
+      <h2 id="about-title">About me<span>.</span></h2>
+      <div class="bio">
+        <p>I’m Sudheesh, a computer science graduate based in India. I build full-stack web apps and AI tools with Python, Java and React.</p>
+        <p>I like making software respond to people in more natural ways. That’s what led me to build a voice assistant for Windows and turn a café into a place to practise Python.</p>
+        <div class="facts">
+          <div><strong>10+</strong>College projects</div>
+          <div><strong>Top 10</strong>HackVyuha finalist</div>
+          <div><strong>8.55<span>/10</span></strong>Engineering CGPA</div>
+        </div>
+      </div>
+    </div>
+    <div class="skills">
+      <div><h3>Languages</h3><p>Python, Java, SQL, TypeScript, JavaScript</p></div>
+      <div><h3>Web development</h3><p>React, Next.js, Node.js, HTML, CSS, JSP, Servlets, REST APIs</p></div>
+      <div><h3>Data &amp; AI</h3><p>MySQL, MongoDB, Firebase, Gemini API, speech recognition</p></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Experience<span>.</span></h2>
+    <div class="timeline">
+      <div><span class="mono">Feb – May 2026</span><div><h3>Full-Stack Web Development Intern</h3><p>Tap Academy · Bengaluru</p><p>I built database-backed web features with Java, MySQL and front-end technologies during my internship.</p></div></div>
+      <div><span class="mono">2022 – 2026</span><div><h3>B.E. in Computer Science</h3><p>Navodaya Institute of Technology · Raichur</p><p>My blockchain supply chain project reached the top 10 at the 2025 HackVyuha Hackathon in Vijayapura.</p></div></div>
+      <div><span class="mono">2025</span><div><h3>Certifications</h3><p>Python · Infosys Springboard<br>Java · SkillUp<br>MongoDB · Simplilearn</p></div></div>
+    </div>
+  </section>
+  <footer id="contact">
+    <div class="wrap">
+      <p class="availability"><span></span>Open to full-time and freelance work</p>
+      <h2>Let’s talk<span>.</span></h2>
+      <div class="email-line">
+        <a href="mailto:sudhee2004s@gmail.com">sudhee2004s@gmail.com <svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <button id="copy" title="Copy email address" aria-label="Copy email address"><svg aria-hidden="true" class="icon copy" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button>
+        <span role="status" id="copy-status"></span>
+      </div>
+      <div class="footer-links">
+        <span>© 2026 Sudheesh S</span>
+        <a href="https://github.com/sudhee004" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <a href="https://www.linkedin.com/in/sudheesh-sura-09a28627a/" target="_blank" rel="noopener">LinkedIn <svg aria-hidden="true" class="icon arrow-up-right" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+        <a href="#home">Back to top <svg aria-hidden="true" class="icon arrow-up" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog aria-labelledby="case-name">
+    <div class="case-inner">
+      <button class="close" aria-label="Close project"><svg aria-hidden="true" class="icon x" width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <div id="case-cover"></div>
+      <div class="case-body"><h2 id="case-name"></h2><div id="details"></div></div>
+    </div>
+  </dialog>
+</body>
+</html>
