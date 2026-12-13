@@ -224,3 +224,106 @@
   border: 0.75cqw solid #6d381d;
   background: radial-gradient(ellipse at 50% 125%, #673519 55%, #c27238 56%);
 }
+
+/* VillageConnect — stacked elliptical hills recede into the morning haze. */
+.scene-village {
+  background:
+    radial-gradient(ellipse 66% 55% at -9% 126%, #236f54 70%, #6db568 99%, transparent 100%),
+    radial-gradient(ellipse 68% 57% at 105% 125%, #267962 68%, #51b47a 99%, transparent 100%),
+    radial-gradient(ellipse 59% 44% at 48% 105%, #78b760 55%, #c9e47c 99%, transparent 100%),
+    radial-gradient(ellipse 63% 55% at 8% 110%, #68b573 50%, #afdb78 99%, transparent 100%),
+    radial-gradient(ellipse 62% 54% at 97% 102%, #58b889 57%, #a8df8b 99%, transparent 100%),
+    radial-gradient(ellipse 45% 53% at -2% 95%, #85cbaf 84%, #b9e6c8 99%, transparent 100%),
+    radial-gradient(ellipse 52% 53% at 104% 90%, #8acba8 65%, #b6e4be 99%, transparent 100%),
+    radial-gradient(circle at 21% 29%, #fff8cf 0 6.8%, #fff6cc66 7%, transparent 20%),
+    linear-gradient(#85cff2, #fff6d7 58%);
+}
+
+.scene-village::before {
+  content: "";
+  position: absolute;
+  top: 28%;
+  right: 15%;
+  width: 14cqw;
+  height: 3cqw;
+  border-radius: 5cqw 5cqw 1cqw 1cqw;
+  background: #fff9e9;
+  box-shadow: -62cqw 6cqw #fff9e9, -56cqw 6cqw #fff9e9;
+}
+
+.scene-village .village-trees {
+  position: absolute;
+  bottom: 47%;
+  left: 66%;
+  width: 5cqw;
+  height: 13cqw;
+  border-radius: 60% 60% 52% 52% / 80% 80% 30% 30%;
+  background: #317f60;
+  box-shadow:
+    4.4cqw 0.8cqw 0 -0.7cqw #54a26d,
+    22cqw -2cqw 0 0.5cqw #368460,
+    27cqw -1cqw #60ad69,
+    -62cqw 4cqw 0 0.5cqw #318562,
+    -57cqw 5cqw 0 -0.6cqw #4c9d60,
+    -42cqw 6cqw 0 -0.5cqw #44865a,
+    -32cqw 10cqw 0 -0.4cqw #569e63;
+}
+
+.scene-village .village-house {
+  position: absolute;
+  width: 11cqw;
+  height: 7cqw;
+  background:
+    linear-gradient(#553d38 0 0) 22% bottom / 20% 69% no-repeat,
+    linear-gradient(#734939 0 0) 83% 40% / 14% 31% no-repeat,
+    linear-gradient(to right, #fff6dc 56%, #ffc892 56%);
+  box-shadow: 1cqw 0.5cqw 0 -0.1cqw #1e694333;
+}
+
+.scene-village .village-house::before {
+  content: "";
+  position: absolute;
+  inset: -69% -10% 97%;
+  background: linear-gradient(48deg, #ff7555 0 51%, #bc4030 51%);
+  clip-path: polygon(0 100%, 32% 0, 68% 0, 100% 100%);
+}
+
+.scene-village .house-west { left: 13%; bottom: 41%; }
+.scene-village .house-east { right: 14%; bottom: 46%; transform: scaleX(-1); }
+.scene-village .house-near { left: 24%; bottom: 31%; transform: scale(1.2); }
+
+.scene-village::after {
+  content: "";
+  position: absolute;
+  top: 69%;
+  left: 50%;
+  width: 22cqw;
+  height: 5cqw;
+  transform: translate(-50%, -50%);
+  border: 0.5cqw solid #fff8cecc;
+  border-radius: 50%;
+  background: radial-gradient(ellipse closest-side, #5e6c2d99, transparent 87%);
+  box-shadow: 0 0 0 1.5cqw #ffffe238;
+}
+
+.scene-village .village-location {
+  position: absolute;
+  z-index: 1;
+  width: 28cqw;
+  height: 28cqw;
+  top: 37%;
+  left: 50%;
+  transform: translate(-50%, -50%) scaleY(1.08) rotate(45deg);
+  border-radius: 50% 50% 9% 50%;
+  background: radial-gradient(circle at 15% 44%, #ffac87, #ff5435 38%, #e43118 72%, #9d221a);
+  box-shadow: inset 1cqw 0.2cqw 1.3cqw #ffd9b4a6, inset -1.4cqw -1.5cqw 2.6cqw #9920147d;
+}
+
+.scene-village .village-location::after {
+  content: "";
+  position: absolute;
+  inset: 26%;
+  border-radius: 50%;
+  background: linear-gradient(100deg, #ffebcd, #fffdf4);
+  box-shadow: inset 1.5cqw 0.6cqw 1.6cqw #be4929b3, 0.5cqw -0.3cqw 0.9cqw #ff9c73;
+}

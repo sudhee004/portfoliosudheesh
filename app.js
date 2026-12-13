@@ -109,6 +109,21 @@ motion.addEventListener('click', () => {
 });
 
 const dialog = document.querySelector('dialog');
+// Re-arm the entrance only after returning above the project section.
+const featured = document.querySelector('.featured');
+const doors = featured.querySelector('.doors');
+if ('IntersectionObserver' in window) {
+  const entrance = new IntersectionObserver(([entry]) => {
+    if (entry.boundingClientRect.top >= window.innerHeight - 1) {
+      doors.classList.remove('open');
+      doors.classList.add('ready');
+    } else if (entry.intersectionRatio >= .2 || entry.boundingClientRect.top <= 0) {
+      doors.classList.add('open');
+    }
+  }, {threshold:[0,.2]});
+  if (featured.getBoundingClientRect().top >= window.innerHeight) doors.classList.add('ready');
+  entrance.observe(featured);
+}
 document.querySelectorAll('.project').forEach(project => {
   project.querySelector('button').addEventListener('click', () => {
     document.querySelector('#case-name').textContent = project.querySelector('h3').textContent;
